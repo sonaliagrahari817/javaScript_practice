@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Myntra Bag</title>
+    <link rel="stylesheet" href="myntra bag.css">
+</head>
+<body>
+     <button class="bag-button" onclick="carQuantity=carQuantity+1;  document.querySelector('#cart-summary').innerText=`Your Bag has ${carQuantity} items`; ">Add to bag</button>
+       <button class="wishlist-button" onclick="carQuantity=carQuantity-1;  document.querySelector('#cart-summary').innerText=`Your Bag has ${carQuantity} items`;">Move to Wishlist</button>
+        <button class="bag-button" onclick="carQuantity=carQuantity+2;  document.querySelector('#cart-summary').innerText=`Your Bag has ${carQuantity} items`; ">Add 1+1 Sale Item</button>
+      <h1 id="cart-summary"></h1>  
+      <script>
+        let carQuantity=0;
+        // document.querySelector('#cart-summary').innerText='Your Bag has ' + carQuantity + ' items'
+        document.querySelector('#cart-summary').innerText=`Your Bag has ${carQuantity} items`;
+      </script>
+</body>
+</html>
